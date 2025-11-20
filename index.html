@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Dizi - 赛博笛韵</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div class="ui-layer">
+        <div class="header">
+            <h1 class="glitch" data-text="CYBER DIZI">CYBER DIZI</h1>
+            <div class="status-bar">
+                <span class="status-dot"></span> SYSTEM ONLINE
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="instruction">点击笛孔或键盘 [1-6] 演奏</div>
+            <button id="btn-auto" class="cyber-btn">启动自动演示 / AUTO PLAY</button>
+        </div>
+
+        <div class="footer">
+            <div class="audio-visualizer" id="visualizer">
+                </div>
+        </div>
+    </div>
+
+    <div id="loading">Initializing Neural Audio...</div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
